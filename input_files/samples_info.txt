@@ -1,0 +1,46 @@
+ID	sex	age	vaccination_t18	cohort	breakthrough_infect
+V214	Male	56.1	4	C: Treated with Chemotherapy	Breakthrough inf.
+V362	Male	58	4	C: Treated with Chemotherapy	No breakthrough inf.
+V198	Female	54.5	4	C: Treated with Chemotherapy	Breakthrough inf.
+V024	Male	Not available	4	B: Treated with Immunotherapy	No breakthrough inf.
+V678	Female	64	4	C: Treated with Chemotherapy	Breakthrough inf.
+V429	Male	62.2	4	B: Treated with Immunotherapy	No breakthrough inf.
+V294	Female	62	4	C: Treated with Chemotherapy	No breakthrough inf.
+V305	Male	Not available	4	B: Treated with Immunotherapy	No breakthrough inf.
+V190	Male	68.4	4	C: Treated with Chemotherapy	Breakthrough inf.
+V035	Male	Not available	4	B: Treated with Immunotherapy	No breakthrough inf.
+V585	Female	63.5	4	C: Treated with Chemotherapy	No breakthrough inf.
+V827	Female	61	4	C: Treated with Chemotherapy	Breakthrough inf.
+V119	Female	56.6	4	C: Treated with Chemotherapy	No breakthrough inf.
+V447	Female	59.8	4	B: Treated with Immunotherapy	No breakthrough inf.
+V387	Male	72.3	4	C: Treated with Chemotherapy	No breakthrough inf.
+V307	Male	Not available	4	C: Treated with Chemotherapy	No breakthrough inf.
+V565	Female	70.4	4	A: Individuals without cancer	No breakthrough inf.
+V511	Female	66.3	4	C: Treated with Chemotherapy	Breakthrough inf.
+V599	Female	64.2	4	C: Treated with Chemotherapy	No breakthrough inf.
+V288	Female	63.6	4	C: Treated with Chemotherapy	Breakthrough inf.
+V755	Female	48.8	4	C: Treated with Chemotherapy	Breakthrough inf.
+V745	Female	49.9	4	C: Treated with Chemotherapy	Breakthrough inf.
+V544	Female	54.3	4	C: Treated with Chemotherapy	Breakthrough inf.
+V473	Female	71.9	4	B: Treated with Immunotherapy	No breakthrough inf.
+V472	Male	Not available	4	B: Treated with Immunotherapy	No breakthrough inf.
+V654	Female	61.3	4	B: Treated with Immunotherapy	No breakthrough inf.
+V275	Male	69	4	A: Individuals without cancer	No breakthrough inf.
+V852	Male	67.9	4	A: Individuals without cancer	No breakthrough inf.
+V481	Female	60.9	4	C: Treated with Chemotherapy	Breakthrough inf.
+V805	Female	51.7	4	C: Treated with Chemotherapy	Breakthrough inf.
+V272	Female	Not available	4	A: Individuals without cancer	No breakthrough inf.
+V538	Female	Not available	4	A: Individuals without cancer	No breakthrough inf.
+V018	Female	72.5	4	A: Individuals without cancer	No breakthrough inf.
+V306	Female	Not available	4	A: Individuals without cancer	No breakthrough inf.
+V383	Male	Not available	4	A: Individuals without cancer	No breakthrough inf.
+V854	Male	Not available	4	A: Individuals without cancer	No breakthrough inf.
+V297	Male	Not available	4	A: Individuals without cancer	No breakthrough inf.
+V639	Female	69.7	4	C: Treated with Chemotherapy	No breakthrough inf.
+V492	Male	Not available	4	C: Treated with Chemotherapy	No breakthrough inf.
+V324	Male	Not available	4	C: Treated with Chemotherapy	No breakthrough inf.
+V181	Female	62.1	4	C: Treated with Chemotherapy	No breakthrough inf.
+V502	Female	Not available	4	A: Individuals without cancer	No breakthrough inf.
+V386	Male	70.5	4	A: Individuals without cancer	No breakthrough inf.
+V057	Male	78.4	4	A: Individuals without cancer	No breakthrough inf.
+V121	Male	62.8	4	A: Individuals without cancer	No breakthrough inf.
