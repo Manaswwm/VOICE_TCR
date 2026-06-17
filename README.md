@@ -17,7 +17,8 @@ VOICE_TCR/
 ├── call_analysis_script.R
 ├── clonality_check.R
 ├── input_files/
-│   ├── samples_metainfo.txt
+│   ├── samples_info.txt
+│   ├── clonality_info.txt
 │   └── Adaptive_calls_output.xlsx
 ```
 
@@ -31,5 +32,6 @@ VOICE_TCR/
   
 ### `input_files/`
 
+- `samples_info.txt` — Text file containing per-individual therapy and vaccination information used to stratify individuals
+- `clonality_info.txt` — Text file containing per-individual clonality measure
 - `Adaptive_calls_output.xlsx` — Excel sheet containing the per-individual COVID-based TCR enrichment score along with classifier output (TCR enriched: TRUE/FALSE)
-- `samples_metainfo.txt` — Text file containing per-individual clonality measure
